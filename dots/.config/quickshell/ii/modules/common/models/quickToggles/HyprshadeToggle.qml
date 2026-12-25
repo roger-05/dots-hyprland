@@ -9,7 +9,7 @@ import qs.modules.common.widgets
 QuickToggleModel {
     id: root
 
-    property string shaderPath: "/home/rudra/.config/hypr/hyprshade/crt_flicker_2.glsl"
+    property string shaderPath: FileUtils.trimFileProtocol(`${Directories.config}/hypr/hyprshade/crt_flicker_2.glsl`)
     property bool _toggled: false
 
     name: Translation.tr("Shader")
